@@ -1,0 +1,10 @@
+{
+  "name": "My Terraform Project",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "hashicorp.terraform"
+      ]
+    }
+  }
+}
